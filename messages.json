@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": [
+      {
+        "text": "AWS Bedrock test successful"
+      }
+    ]
+  }
+]
